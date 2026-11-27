@@ -1,0 +1,16 @@
+Load Balancer 
+
+# Update package index and upgrade packages
+sudo apt update -y
+sudo apt upgrade -y
+
+# Install Apache web server
+sudo apt install -y apache2
+
+# Start and enable Apache
+sudo systemctl start apache2
+sudo systemctl enable apache2
+
+# Create a simple HTML file with dynamic hostname
+echo "<html><h1>Welcome to Apache Web Server on Ubuntu - $(hostname)!</h1></html>" | sudo tee /var/www/html/index.html > /dev/null
+
