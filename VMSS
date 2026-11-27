@@ -1,0 +1,14 @@
+sudo apt update
+sudo apt install -y stress
+stress --cpu 8 --timeout 900
+
+Aks https://github.com/Ashfaque-9x/azure-devops-pipeline-with-acr-and-aks
+
+
+
+
+
+az aks check-acr --resource-group testaks  --name sfdsjl --acr newcontainer4365456 
+
+
+az aks update --resource-group testaks --name sfdsjl --attach-acr newcontainer4365456
